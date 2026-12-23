@@ -1,0 +1,13 @@
+C_34_15_8_12477.txt v=34 k=15 t=8 blocks=12477 bad_lines=0 subsets=18156204 missing=0
+C_35_16_8_8320.txt v=35 k=16 t=8 blocks=8320 bad_lines=0 subsets=23535820 missing=0
+C_36_10_7_139049.txt v=36 k=10 t=7 blocks=139049 bad_lines=0 subsets=8347680 missing=0
+C_36_17_8_6494.txt v=36 k=17 t=8 blocks=6494 bad_lines=0 subsets=30260340 missing=0
+C_37_10_7_181654.txt v=37 k=10 t=7 blocks=181654 bad_lines=0 subsets=10295472 missing=0
+C_40_18_8_9991.txt v=40 k=18 t=8 blocks=9991 bad_lines=0 subsets=76904685 missing=0
+C_43_9_6_151211.txt v=43 k=9 t=6 blocks=151211 bad_lines=0 subsets=6096454 missing=0
+C_44_16_6_3460.txt v=44 k=16 t=6 blocks=3460 bad_lines=0 subsets=7059052 missing=0
+C_44_19_7_3439.txt v=44 k=19 t=7 blocks=3439 bad_lines=0 subsets=38320568 missing=0
+C_45_16_6_4103.txt v=45 k=16 t=6 blocks=4103 bad_lines=0 subsets=8145060 missing=0
+C_45_20_6_736.txt v=45 k=20 t=6 blocks=736 bad_lines=0 subsets=8145060 missing=0
+C_45_20_7_2631.txt v=45 k=20 t=7 blocks=2631 bad_lines=0 subsets=45379620 missing=0
+C_46_19_7_5431.txt v=46 k=19 t=7 blocks=5431 bad_lines=0 subsets=53524680 missing=0
