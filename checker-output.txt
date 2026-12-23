@@ -1,0 +1,1 @@
+C_68_13_4_2183.txt blocks 2183 bad_lines 0 quads 814385 missing 0 distinct_blocks 2183
