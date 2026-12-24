@@ -1,7 +1,7 @@
 # C(56,13,4): 829-block cover, not a record
 
 - File: `C_56_13_4_829.txt` (829 blocks, 13-subsets of points 1..56). Seed was 832 blocks (same scorer).
-- sha256: see `sha256sum` of the file (`checker-output.txt` holds the scorer result).
+- sha256: 92004a354841b5d0d2399bd5accae9f58403c633b7457e4f8468fbbb8a1c7844
 - Checker: `check-c56.py` (run `python3 -I check-c56.py C_56_13_4_829.txt 56 13 4`). It prints the block count when every 4-subset of 56 points is covered, else 1000000000. Output: `829`.
 - Live archive (coveringrepository.com, `wave-75/live-archive-20261223.txt`, row `56 13 04 04 816`): 816 blocks.
 
